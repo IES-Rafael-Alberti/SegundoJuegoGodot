@@ -21,7 +21,6 @@ func _on_hitbox_body_entered(body: Node2D) -> void:
 	emit_signal("yunque_destroyed")
 	velocity = Vector2 (0, 0)
 
-
 func _on_timer_timeout() -> void:
 	emit_signal("yunque_destroyed")
 	self.queue_free()

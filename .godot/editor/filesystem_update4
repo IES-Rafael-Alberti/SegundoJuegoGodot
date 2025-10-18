@@ -1,0 +1,7 @@
+res://scenes/PlayerInfo.tscn
+res://scripts/pause.gd
+res://scenes/pause.tscn
+res://scenes/game.tscn
+res://scripts/player_info.gd
+res://scenes/yunque.tscn
+res://scripts/yunque.gd

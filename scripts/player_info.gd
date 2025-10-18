@@ -12,4 +12,4 @@ func add_coin() -> void:
 	update_display()
 
 func update_display() -> void:
-	coins_label.text = str(coins)        # el Label necesita String
+	coins_label.text = str(coins)

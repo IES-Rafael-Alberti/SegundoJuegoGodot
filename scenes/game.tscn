@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://gwu5n8naeag8"]
+[gd_scene load_steps=17 format=3 uid="uid://gwu5n8naeag8"]
 
 [ext_resource type="PackedScene" uid="uid://j4xdtk4bm3ru" path="res://scenes/player.tscn" id="1_yqjtg"]
 [ext_resource type="Script" uid="uid://c4d47fncx123g" path="res://scripts/player.gd" id="2_lnu2h"]
@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b735ybwfeem8" path="res://scenes/killingzone.tscn" id="6_p57ef"]
 [ext_resource type="PackedScene" uid="uid://bwwpn2h54s5au" path="res://scenes/slime.tscn" id="7_u5sy4"]
 [ext_resource type="FontFile" uid="uid://comrdi0l5vx3n" path="res://brackeys_platformer_assets/fonts/PixelOperator8.ttf" id="8_gee14"]
+[ext_resource type="PackedScene" uid="uid://bpxoenr38sqox" path="res://scenes/pause.tscn" id="10_vtaks"]
 [ext_resource type="PackedScene" uid="uid://rph7hsxpxca" path="res://scenes/PlayerInfo.tscn" id="11_kvpfn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lnu2h"]
@@ -329,10 +330,10 @@ position = Vector2(360, -43)
 
 [node name="Labels" type="Node" parent="."]
 
-[node name="Label" type="Label" parent="Labels"]
+[node name="BasicControls" type="Label" parent="Labels"]
 offset_left = -97.0
 offset_top = -44.0
-offset_right = 75.0
+offset_right = -3.0
 offset_bottom = -14.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8_gee14")
@@ -341,7 +342,7 @@ text = "Space to Jump
 A or <- to right
 D or -> to left"
 
-[node name="Label2" type="Label" parent="Labels"]
+[node name="Fall1" type="Label" parent="Labels"]
 offset_left = 64.0
 offset_top = 24.0
 offset_right = 98.0
@@ -352,18 +353,19 @@ theme_override_font_sizes/font_size = 8
 text = "Fall 
 Hurts"
 
-[node name="Label3" type="Label" parent="Labels"]
-offset_left = -440.0
-offset_top = -112.0
-offset_right = -362.0
-offset_bottom = -82.0
+[node name="Fire" type="Label" parent="Labels"]
+offset_left = -433.0
+offset_top = -117.0
+offset_right = -365.0
+offset_bottom = -87.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("8_gee14")
 theme_override_font_sizes/font_size = 8
-text = "A dangerous 
-coin"
+text = "Press F or 
+right clik
+ to fire"
 
-[node name="Label4" type="Label" parent="Labels"]
+[node name="DobleJump" type="Label" parent="Labels"]
 offset_left = -548.0
 offset_top = -344.0
 offset_right = -464.0
@@ -375,7 +377,7 @@ text = "Press space
 in the air 
 to doble jump"
 
-[node name="Label5" type="Label" parent="Labels"]
+[node name="Dash" type="Label" parent="Labels"]
 offset_left = -834.0
 offset_top = 4.0
 offset_right = -750.0
@@ -387,3 +389,5 @@ text = "Press intro
 to dash"
 
 [node name="PlayerInfo" parent="." instance=ExtResource("11_kvpfn")]
+
+[node name="Pause" parent="." instance=ExtResource("10_vtaks")]

@@ -1,3 +1,8 @@
+Button
+ColorRect
+Control
+Label
+CanvasLayer
 AudioStreamPlayer2D
 AudioListener2D
 AnimatedSprite2D

@@ -1,6 +1,6 @@
 [gd_scene load_steps=17 format=3 uid="uid://rph7hsxpxca"]
 
-[ext_resource type="Script" uid="uid://cmf8cxl4boeyw" path="res://player_info.gd" id="1_8cyp6"]
+[ext_resource type="Script" uid="uid://cmf8cxl4boeyw" path="res://scripts/player_info.gd" id="1_8cyp6"]
 [ext_resource type="FontFile" uid="uid://dryep6wcvfh42" path="res://brackeys_platformer_assets/fonts/PixelOperator8-Bold.ttf" id="1_yuusw"]
 [ext_resource type="Texture2D" uid="uid://cetdbnw7w5a3l" path="res://brackeys_platformer_assets/sprites/coin.png" id="3_rwfgh"]
 
@@ -116,3 +116,4 @@ position = Vector2(984, 48)
 scale = Vector2(5.250003, 5)
 sprite_frames = SubResource("SpriteFrames_epb3l")
 animation = &"HUD_coin"
+autoplay = "HUD_coin"
